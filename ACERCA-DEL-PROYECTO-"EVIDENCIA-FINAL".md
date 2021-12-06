@@ -37,6 +37,7 @@ MÉTODOS DE LA CLASE:
 ***
 
 **Clase PACIENTE: SubClase del programa en donde se definen las variables referentes a la dada de alta de pacientes.**
+
 VARIABLES DE LA CLASE: 
 * nombre_paciente, id_paciente, area, id_medico, id_cita.
 
@@ -57,6 +58,7 @@ MÉTODOS DE LA CLASE:
 
 
 **Clase MEDICO: SubClase del programa en donde se definen las variables referentes a la dada de alta de médicos.**
+
 VARIABLES DE LA CLASE: 
 * nombre_medico, id_medico, especialidad.
 
@@ -72,6 +74,7 @@ MÉTODOS DE LA CLASE:
 ***
 
 **Clase CITA: SubClase del programa en donde se definen las variables referentes a la dada de alta de citas.**
+
 VARIABLES DE LA CLASE: 
 * id_cita, motivo_cita, fecha_cita, id_medico, id_paciente.
 
